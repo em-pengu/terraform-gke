@@ -1,7 +1,7 @@
 
 variable "gcp-project" {
   description = "GCP project"
-  default     = "icai2025"
+  default     = "imat-td-2026-202309778"
 }
 
 variable "gcp-network" {
@@ -22,7 +22,7 @@ variable "gcp-zone" {
 variable "gcp-cluster-name" {
   description = "Cluster name"
   type        = string
-  default     = "jvherrera-cluster"
+  default     = "python-appgke-cluster"
 }
 
 variable "gcp-node-count" {
@@ -33,10 +33,10 @@ variable "gcp-node-count" {
 variable "gcp-node-size" {
   description = "K8s Worker nodes"
   type        = string
-  default     = "e2-small"
+  default     = "e2-standard-2"
 }
 variable "gcp-bucket-name" {
   description = "Bucket Name"
   type        = string
-  default     = "jherrera-bucket"
+  default     = "imat-td-202309778-bucket"
 }
